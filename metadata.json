@@ -1,0 +1,6 @@
+{
+  "name": "Karnataka Bus Simulator",
+  "description": "Playable 3D Android-friendly bus simulator across Bengaluru, Mysuru, Hassan highways, and Mangaluru coastal roads with KSRTC and Airavat Volvo buses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
